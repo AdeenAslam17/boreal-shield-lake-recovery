@@ -1,0 +1,14 @@
+# Field records and working documents
+data/
+*.xlsx
+*.xls
+*.docx
+*.csv
+*.tsv
+
+# Local outputs and R sessions
+outputs/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
